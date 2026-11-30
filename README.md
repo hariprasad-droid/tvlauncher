@@ -89,4 +89,4 @@ app/src/main/java/com/hari/tvlauncher/
 ## Credits
 
 - UI icons: [Material Design Icons](https://github.com/google/material-design-icons) (Apache License 2.0)
-- Built by Hari Prasad
+- Built by Hari

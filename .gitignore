@@ -16,3 +16,6 @@ local.properties
 
 # Personal / copyrighted wallpapers: keep out of the public repo
 /app/src/main/assets/wallpapers/
+
+# Wallpapers parked here while building the public APK
+/_private_wallpapers/
